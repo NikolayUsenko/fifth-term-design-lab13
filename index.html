@@ -1,13 +1,258 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>fifth-term-design-lab13</title>
-  </head>
-  <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
-  </body>
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090e1b">
+  <title>TECHSTORE — Магазин электроники</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="progress-bar"></div>
+
+  <!-- HEADER -->
+  <header class="header">
+    <a href="#" class="logo">TECH<span>STORE</span></a>
+
+    <nav class="navigation">
+      <a href="#home">Главная</a>
+      <a href="#catalog">Каталог</a>
+      <a href="#showcase">Новинки</a>
+    </nav>
+
+    <a href="#catalog" class="header-button">Каталог товаров</a>
+  </header>
+
+  <main>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+      <div class="hero__content">
+
+        <span class="hero__badge">
+          ● ТЕХНОЛОГИИ БУДУЩЕГО
+        </span>
+
+        <h1 class="hero__title">
+          Технологии,<br>
+          которые <span>меняют жизнь</span>
+        </h1>
+
+        <p class="hero__text">
+          Открой для себя мир современной электроники.
+          Смартфоны, ноутбуки и гаджеты по отличным ценам.
+        </p>
+
+        <div class="hero__actions">
+          <a href="#catalog" class="btn btn--primary">
+            Смотреть каталог →
+          </a>
+
+          <a href="#showcase" class="btn btn--secondary">
+            Новинки
+          </a>
+        </div>
+
+        <div class="hero__stats">
+          <div>
+            <strong>500+</strong>
+            <span>Товаров</span>
+          </div>
+          <div>
+            <strong>24/7</strong>
+            <span>Поддержка</span>
+          </div>
+          <div>
+            <strong>100%</strong>
+            <span>Качество</span>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="hero__visual">
+        <div class="hero__glow"></div>
+
+        <img
+          class="hero__image"
+          src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=900"
+          alt="Современный смартфон"
+        >
+
+        <div class="hero__floating">
+          <span>NEW COLLECTION</span>
+          <strong>2026</strong>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- CATALOG SECTION -->
+    <section class="catalog section" id="catalog">
+
+      <div class="section-heading reveal">
+        <span class="section-label">НАШ АССОРТИМЕНТ</span>
+        <h2>Популярные товары</h2>
+        <p>Выбирай лучшие устройства для работы и отдыха</p>
+      </div>
+
+      <div class="products">
+
+        <article class="product-card">
+          <div class="product-card__image">
+            <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=600" alt="Ноутбук">
+            <span class="product-tag">ХИТ</span>
+          </div>
+          <div class="product-card__info">
+            <span class="product-category">КОМПЬЮТЕРЫ</span>
+            <h3>MacBook Pro</h3>
+            <p>Мощный ноутбук для любых задач</p>
+            <div class="product-bottom">
+              <strong>149 990 ₽</strong>
+              <button class="buy-button">+</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__image">
+            <img src="https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=600" alt="Смартфон">
+            <span class="product-tag">NEW</span>
+          </div>
+          <div class="product-card__info">
+            <span class="product-category">СМАРТФОНЫ</span>
+            <h3>iPhone</h3>
+            <p>Современный смартфон</p>
+            <div class="product-bottom">
+              <strong>99 990 ₽</strong>
+              <button class="buy-button">+</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__image">
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600" alt="Наушники">
+          </div>
+          <div class="product-card__info">
+            <span class="product-category">АУДИО</span>
+            <h3>Headphones Pro</h3>
+            <p>Чистый и мощный звук</p>
+            <div class="product-bottom">
+              <strong>24 990 ₽</strong>
+              <button class="buy-button">+</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__image">
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600" alt="Часы">
+          </div>
+          <div class="product-card__info">
+            <span class="product-category">АКСЕССУАРЫ</span>
+            <h3>Smart Watch</h3>
+            <p>Умные часы на каждый день</p>
+            <div class="product-bottom">
+              <strong>19 990 ₽</strong>
+              <button class="buy-button">+</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__image">
+            <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?w=600" alt="Беспроводные наушники">
+          </div>
+          <div class="product-card__info">
+            <span class="product-category">АУДИО</span>
+            <h3>Wireless Audio</h3>
+            <p>Свобода без проводов</p>
+            <div class="product-bottom">
+              <strong>12 990 ₽</strong>
+              <button class="buy-button">+</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__image">
+            <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=600" alt="Ноутбук">
+          </div>
+          <div class="product-card__info">
+            <span class="product-category">КОМПЬЮТЕРЫ</span>
+            <h3>Ultrabook Air</h3>
+            <p>Лёгкость и производительность</p>
+            <div class="product-bottom">
+              <strong>89 990 ₽</strong>
+              <button class="buy-button">+</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- PIN SECTION -->
+    <section class="pin-section" id="showcase">
+
+      <div class="pin-track">
+
+        <div class="pin-slide pin-slide--intro">
+          <span class="section-label">TECHSTORE EXCLUSIVE</span>
+          <h2>Технологии<br>без границ<span>.</span></h2>
+          <p>Листай вниз, чтобы открыть нашу подборку устройств.</p>
+          <span class="scroll-hint">SCROLL TO EXPLORE ↓</span>
+        </div>
+
+        <div class="pin-slide pin-slide--product">
+          <span class="pin-number">01 / 03</span>
+          <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=900" alt="Ноутбук">
+          <div>
+            <span class="section-label">PERFORMANCE</span>
+            <h2>Мощность<br>в каждом движении</h2>
+            <p>Ноутбуки для творчества, работы и новых достижений.</p>
+          </div>
+        </div>
+
+        <div class="pin-slide pin-slide--product">
+          <span class="pin-number">02 / 03</span>
+          <img src="https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=900" alt="Смартфон">
+          <div>
+            <span class="section-label">INNOVATION</span>
+            <h2>Будущее<br>у тебя в руках</h2>
+            <p>Смартфоны с современными технологиями и возможностями.</p>
+          </div>
+        </div>
+
+        <div class="pin-slide pin-slide--product">
+          <span class="pin-number">03 / 03</span>
+          <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=900" alt="Наушники">
+          <div>
+            <span class="section-label">PURE SOUND</span>
+            <h2>Почувствуй<br>каждую ноту</h2>
+            <p>Наушники для полного погружения в музыку.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <a href="#" class="logo">TECH<span>STORE</span></a>
+      <p>© 2026 TECHSTORE. Магазин современной электроники.</p>
+      <a href="#home">Наверх ↑</a>
+    </footer>
+
+  </main>
+
+  <script type="module" src="/src/main.js"></script>
+
+</body>
 </html>
